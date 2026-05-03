@@ -1,0 +1,42 @@
+# =============================================================
+# requirements.txt — All dependencies for Stress Monitor
+# Install with: pip install -r requirements.txt
+#
+# Python 3.10+ required
+# Windows 10/11 recommended
+# =============================================================
+
+# ---- Core ML & Data ----
+torch>=2.0.0              # LSTM + Transformer model
+<<<<<<< HEAD
+tensorflow>=2.16.0        # Uploaded Keras LSTM inference model (.h5)
+=======
+>>>>>>> ae1a6f1 (Fix streaming port fallback, model load, prediction mappings, DB feature mapping, and tests)
+numpy>=1.24.0             # Array operations
+pandas>=2.0.0             # Data manipulation + DB queries
+scikit-learn>=1.3.0       # Scaler, train/test split, metrics
+joblib>=1.3.0             # Scaler persistence
+
+# ---- Dashboard ----
+streamlit>=1.32.0         # Web dashboard
+plotly>=5.18.0            # Interactive charts
+
+# ---- Sensor Collection ----
+pynput>=1.7.6             # Keyboard + mouse tracking
+opencv-python>=4.8.0      # Webcam capture
+mediapipe>=0.10.0         # Face mesh + eye landmark detection
+
+# ---- Alerts ----
+plyer>=2.1.0              # Desktop notifications (Windows/Mac/Linux)
+<<<<<<< HEAD
+pystray>=0.19.5           # Optional system tray background app
+Pillow>=10.0.0            # Tray icon drawing for desktop_app.py
+
+# ---- Utilities ----
+python-dateutil>=2.8.2    # Date handling
+pytest>=8.0.0             # Test runner
+=======
+
+# ---- Utilities ----
+python-dateutil>=2.8.2    # Date handling
+>>>>>>> ae1a6f1 (Fix streaming port fallback, model load, prediction mappings, DB feature mapping, and tests)
